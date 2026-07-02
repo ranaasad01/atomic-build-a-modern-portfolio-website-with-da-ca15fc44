@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact",
+    "cta": "Hire Me"
+  },
+  "footer": {
+    "tagline": "Crafting immersive digital experiences with modern web technologies. Open to new opportunities.",
+    "navigation": "Navigation",
+    "getInTouch": "Get in touch",
+    "available": "Available for freelance projects and full-time roles.",
+    "copyright": "Crafted with care."
+  }
+}

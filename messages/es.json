@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "contact": "Contacto",
+    "cta": "Contratarme"
+  },
+  "footer": {
+    "tagline": "Creando experiencias digitales inmersivas con tecnologías web modernas. Abierto a nuevas oportunidades.",
+    "navigation": "Navegación",
+    "getInTouch": "Ponte en contacto",
+    "available": "Disponible para proyectos freelance y roles a tiempo completo.",
+    "copyright": "Hecho con cuidado."
+  }
+}
